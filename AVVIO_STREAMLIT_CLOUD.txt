@@ -1,0 +1,13 @@
+ISTRUZIONI RAPIDE STREAMLIT CLOUD
+
+1. Apri GitHub.
+2. Entra nel repository della app.
+3. Cancella il vecchio file packages.txt, se presente.
+4. Carica tutti i file di questa cartella.
+5. Su Streamlit Cloud clicca Manage app -> Reboot app.
+6. Verifica che il Main file path sia:
+   streamlit_app.py
+
+ERRORE RISOLTO
+Il messaggio "Unable to locate package Nessun / pacchetto / sistema / obbligatorio" dipendeva da packages.txt.
+In questa versione packages.txt non esiste piu.
